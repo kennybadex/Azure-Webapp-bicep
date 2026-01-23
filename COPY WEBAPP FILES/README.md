@@ -1,4 +1,4 @@
-W5 Azure Web App ZIP Deployment Script (PowerShell + Kudu API)
+Azure Web App ZIP Deployment Script (PowerShell + Kudu API)
 
 This repository contains a PowerShell script that Copies webapp file to a deployed Azure App Service using Kudu ZIP Deploy.
 
