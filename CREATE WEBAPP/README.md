@@ -1,4 +1,4 @@
-W5 Azure Web App Deployment (PowerShell + Bicep)
+Azure Web App Deployment (PowerShell + Bicep)
 
 The <1_CREATE_WEBAPP.ps1> script deploys an Azure Web App using a PowerShell wrapper and a Bicep template.
 The script selects the correct App Service Plan (Primary/Secondary), detects its region, and runs the Bicep deployment.
@@ -39,7 +39,7 @@ Sample Usage
 
 Parameters (Script)
 
-clientCode – Used to form Web App name (w5<clientCode>)
+clientCode – Used to form Web App name (<clientCode>)
 
 WebAppType – Primary or Secondary
 
@@ -62,7 +62,7 @@ What the Bicep Template Configures
 
 - Enables FTPS, HTTP/2, detailed errors
 
-- Sets virtual directories (/, /W5DataServer, /webapi, /portal)
+- Sets virtual directories (/, /DataServer, /webapi, /portal)
 
 - Sends HTTP logs to Blob Storage via SAS
 
