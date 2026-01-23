@@ -58,11 +58,11 @@ resourceGroup – Target Resource group
 
 What the Bicep Template Configures
 
-- Creates Web App w5<clientCode> in the App Service Plan’s region
+- Creates Web App <clientCode> in the App Service Plan’s region
 
 - Enables FTPS, HTTP/2, detailed errors
 
-- Sets virtual directories (/, /DataServer, /webapi, /portal)
+- Sets virtual directories e.g (/DataServer, /webapi, /portal)
 
 - Sends HTTP logs to Blob Storage via SAS
 
