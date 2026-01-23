@@ -1,4 +1,4 @@
-W5 Azure Web App Cloner (PowerShell + Bicep)
+Azure Web App Cloner (PowerShell + Bicep)
 
 This script clones an existing Azure Web App by copying its configuration, app settings, and optional logging settings, then provisioning a new Web App using a Bicep template.
 
